@@ -1,3 +1,4 @@
+alert("JavaScript is working!");
 document.getElementById("contactForm")
     .addEventListener("submit", function(event) {
         event.preventDefault();
